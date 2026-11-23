@@ -1,0 +1,11 @@
+#Indeci original database
+scraper/data/raw/*.csv
+
+#Python environment
+_pycache_/
+.venv/
+venv
+
+#Environment
+.env
+.env.*
