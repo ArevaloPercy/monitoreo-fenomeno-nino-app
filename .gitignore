@@ -2,10 +2,10 @@
 scraper/data/raw/*.csv
 
 #Python environment
-_pycache_/
-.venv/
-venv
+__pycache__/ Ignore the python caché folders
+.venv/ Ignore virtuals environments
+venv Ignore virtuals environments
 
 #Environment
-.env
-.env.*
+.env Ignore files with that name
+.env.* Ignore files that starts with that name

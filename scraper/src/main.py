@@ -37,3 +37,4 @@ print(
 print(df["VIVIENDAS DESTRUIDAS"].value_counts(dropna=False))
 print(df["VIVIENDAS DESTRUIDAS"].sum())
 print((df["VIVIENDAS DESTRUIDAS"] > 0).sum())
+print(df.groupby("DPTO.")["VIVIENDAS DESTRUIDAS"].sum().sort_values(ascending=False))
