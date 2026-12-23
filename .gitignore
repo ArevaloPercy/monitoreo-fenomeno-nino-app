@@ -1,11 +1,19 @@
-#Indeci original database
+# INDECI original database
 scraper/data/raw/*.csv
 
-#Python environment
-__pycache__/ Ignore the python caché folders
-.venv/ Ignore virtuals environments
-venv Ignore virtuals environments
+# Downloaded reports
+scraper/data/reports/*.pdf
 
-#Environment
-.env Ignore files with that name
-.env.* Ignore files that starts with that name
+# Python cache
+__pycache__/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Private notes
+scraper/step.txt
